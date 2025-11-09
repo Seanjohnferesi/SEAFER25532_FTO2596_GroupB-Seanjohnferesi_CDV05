@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta name="description" content="Father's Developer Portfolio showcasing projects, skills, and contact information." />
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Sora:wght@100..800&display=swap" rel="stylesheet">
+        <title>Developer Portfolio</title>
+        <link rel="stylesheet" href="styles.css" />
+    </head>
+    <body>
+        <div class="wrap">
+            <header>
+                <h1 class="gradient">Sean John Feresi</h1>
+                <p class="subtitle">Web Developer & Student</p>
+            </header>
+
+
+            <section class="hero section">
+                <div class="hero-text">
+                    <h2>Hello, I'm <span class="gradient">SEAN</span></h2>
+                    <p>I build clean, responsive, and user-friendly web experiences and I build fast, accessible, and responsive web applications that deliver seamless user experiences.</p>
+                    <div class="buttons">
+                        <a href="#projects">
+                            <button>View Projects</button>
+                        </a>
+                        <a href="#contact">
+                            <button class="secondary">Contact Me</button>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-img">
+                    <div class="card profile">
+                        <img src="./assets/turn this into a pro.png" alt="Father Profile Picture" width="100%" />
+                        <p class="bio">A passionate web development student learning to create modern and meaningful digital experiences.</p>
+                    </div>
+                </div>
+            </section>
+
+
+            <section class="section skills">
+                <h3>Skills</h3>
+                <div class="skill">
+                    <div>
+                        <span>HTML</span>
+                        <span>90%</span>
+                    </div>
+                    <div class="bar"><span style="width: 90%"></span></div>
+                </div>
+
+                <div class="skill">
+                    <div>
+                        <span>CSS</span>
+                        <span>85%</span>
+                    </div>
+                    <div class="bar"><span style="width: 85%"></span></div>
+                </div>
+
+                <div class="skill">
+                    <div>
+                        <span>JavaScript</span>
+                        <span>70%</span>
+                    </div>
+                    <div class="bar"><span style="width: 70%"></span></div>
+                </div>
+            </section>
+
+
+            <section class="section projects" id="projects">
+                <h3>Projects</h3>
+                <div class="project-grid">
+                    <div class="project">
+                        <img src="./assets/kanban-board-desk.png" alt="Project 1 Screenshot" />
+                        <h4>Kanban Board</h4>
+                        <p>
+                            A fully-featured, responsive, and dynamic Kanban board application that allows users to manage tasks efficiently.  
+                            Includes task creation, editing, deletion, local storage persistence, API integration, and light/dark theme support.
+                        </p>
+                        <p class="tags">HTML, CSS, JavaScript</p>
+                        <a href="https://kanban-nakama.netlify.app/">View Project</a>
+                    </div>
+                    
+
+
+                    <div class="project">
+                        <img src="./assets/podcast-desk.png" alt="Project 2 Screenshot" />
+                        <h4>Podcast App</h4>
+                        <p>
+                            A responsive React application that fetches and displays podcasts from an API. Users can browse podcast previews, and view detailed information in a modal.
+                        </p>
+                        <p class="tags">HTML, CSS, JavaScript, React</p>
+                        <a href="https://github.com/Seanjohnferesi/SEAFER25532_FTO2506_GroupB_Seanjohnferesi_DJS03">View Repository</a>
+                    </div>
+                </div>
+            </section>
+
+
+            <section class="section contact" id="contact">
+                <div class="left">
+                    <h3>Contact Me</h3>
+                    <p>Let's connect!</p>
+                    <form>
+                        <input type="text" placeholder="Your Name" required />
+                        <input type="email" placeholder="Your Email" required />
+                        <textarea placeholder="Your Message" rows="4" required></textarea>
+                    </form>
+                </div>
+            </section>
+        </div>
+    </body>
+</html>
